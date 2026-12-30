@@ -196,5 +196,3 @@ Before relying on this README's run instructions, correct the script so that it 
 - `asyncio`
 - `pywizlight`
 - Philips WiZ smart lighting over the local network
-
-
